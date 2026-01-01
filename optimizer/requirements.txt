@@ -1,0 +1,11 @@
+# Ghostshell Optimizer Requirements
+
+# DSPy
+dspy-ai>=2.4.0
+
+# ML Stack (for metric validation)
+torch>=2.1.0
+transformers>=4.40.0
+
+# Utilities
+pyyaml>=6.0

@@ -1,0 +1,4 @@
+.dspy_cache/
+optimization_results/
+__pycache__/
+*.pyc
